@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style 2: Minimal & Clean</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fafafa;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .label {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0,0,0,0.7);
+      color: white;
+      padding: 8px 20px;
+      border-radius: 99px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .card {
+      max-width: 540px;
+      width: 100%;
+    }
+    .meta {
+      font-size: 12px;
+      font-weight: 500;
+      color: #bbb;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 48px;
+    }
+    .progress-bar {
+      width: 100%;
+      height: 2px;
+      background: #eee;
+      margin-bottom: 8px;
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 33%;
+      background: #111;
+      border-radius: 99px;
+    }
+    h2 {
+      font-size: 28px;
+      font-weight: 300;
+      color: #111;
+      margin-bottom: 40px;
+      line-height: 1.4;
+      letter-spacing: -0.3px;
+    }
+    .option {
+      border-bottom: 1px solid #eee;
+      padding: 18px 0;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 400;
+      color: #555;
+      transition: color 0.15s;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .option:hover { color: #111; }
+    .option:hover .arrow { opacity: 1; }
+    .arrow {
+      opacity: 0;
+      font-size: 18px;
+      color: #111;
+      transition: opacity 0.15s;
+    }
+    .footer {
+      margin-top: 48px;
+      font-size: 13px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="label">Style 2: Minimal & Clean</div>
+  <div class="card">
+    <div class="progress-bar"><div class="progress-fill"></div></div>
+    <div class="meta">Question 2 of 6</div>
+    <h2>You have a free weekend with no plans. What sounds most exciting?</h2>
+    <div class="option">Last-minute flight somewhere I've never been <span class="arrow">→</span></div>
+    <div class="option">Cozy at home with snacks and a good show <span class="arrow">→</span></div>
+    <div class="option">A farmers market and long brunch with friends <span class="arrow">→</span></div>
+    <div class="option">Morning yoga, smoothie, maybe a hike <span class="arrow">→</span></div>
+    <div class="option">Honestly? Catch up on sleep and to-dos <span class="arrow">→</span></div>
+    <div class="footer">What's Your Coffee Personality?</div>
+  </div>
+</body>
+</html>

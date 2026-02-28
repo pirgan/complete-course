@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --background-start: #fdf6ec;
+  --background-end: #f5e6d3;
+  --card-bg: #fffaf4;
+  --copper: #b87333;
+  --copper-dark: #9a6128;
+  --foreground: #2d1a0e;
+  --muted: #7a5c44;
+  --border: #e8d5be;
+  --font-heading: var(--font-lora);
+  --font-body: var(--font-dm-sans);
+}
+
+@theme inline {
+  --color-background: var(--background-start);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-dm-sans);
+  --font-serif: var(--font-lora);
+}
+
+body {
+  background: linear-gradient(135deg, var(--background-start) 0%, var(--background-end) 100%);
+  background-attachment: fixed;
+  color: var(--foreground);
+  font-family: var(--font-dm-sans), system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.font-heading {
+  font-family: var(--font-lora), Georgia, serif;
+}
